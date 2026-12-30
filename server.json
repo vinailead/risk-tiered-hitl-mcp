@@ -1,0 +1,13 @@
+{
+  "name": "risk-tiered-hitl-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency stdio MCP server enforcing risk-tiered HITL locks and hash-chained audit trails.",
+  "repository": "https://github.com/vinailead/risk-tiered-hitl-mcp",
+  "license": "MIT",
+  "transport": "stdio",
+  "command": "python3",
+  "args": ["mcp_server.py"],
+  "env": {
+    "HITL_POLICY_FILE": "Optional path to JSON tool-to-tier policy file (unknown tools fail closed to TIER_2_WRITE_HITL)"
+  }
+}

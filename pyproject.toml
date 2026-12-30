@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "risk-tiered-hitl-mcp"
+version = "0.1.0"
+description = "Zero-dependency stdio MCP server enforcing risk-tiered HITL locks and hash-chained audit trails."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+risk-tiered-hitl-mcp = "mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["hitl_gate", "mcp_server"]
