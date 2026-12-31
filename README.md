@@ -1,5 +1,7 @@
 # risk-tiered-hitl-mcp
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/vinailead/risk-tiered-hitl-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vinailead/risk-tiered-hitl-mcp)
+
 Zero-dependency Python library and stdio **MCP server** enforcing risk-tiered Human-in-the-Loop (HITL) locks and a hash-chained audit trail.
 
 ## Tiers
